@@ -1,1 +1,1 @@
-Welcome to the ls2017 wiki!
+Wiki dedicada á disciplina de leitura de Software, UFG 2017/2
