@@ -8,4 +8,4 @@ Esta ferramenta realiza a analise do código, ficando em suas fuões, na tentati
 Esta ferramenta faz analise estática de código, procurando erros como retorno de funções, variáveis não inicializadas, ponto e virgula, parenteses, colchetes, nomes de variáveis, etc
 
 #### Security Bugs
-Esta ferramenta é dedicada à analise estática de código, detectando bugs, e seu principal diferencial é a integração com as principais IDEs do mercado, podendo ser instalada na forma de plug-ins e seus relatórios são exibidos no próprio console da aplicação, facilitando a vida do programador.
+Esta ferramenta é dedicada à analise estática de código, detectando principalmente bugs relativos á segurança, e seu principal diferencial é a integração com as principais IDEs do mercado, podendo ser instalada na forma de plug-in e seus relatórios são exibidos no próprio console da aplicação, facilitando a vida do programador.
